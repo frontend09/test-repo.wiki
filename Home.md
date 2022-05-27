@@ -1,6 +1,4 @@
-# Software Requirement Specification 규칙
-
-# 비즈니스 요구사항
+# 게임 요구사항
 
 ---
 ## contents
